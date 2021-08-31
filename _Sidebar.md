@@ -12,7 +12,7 @@
 
 ### Links
 * [Project source files](https://github.com/echopen-foundation/echolab_target)
-* [Other echʘlab projects](https://github.com/echopen-foundation/echolab_target/wiki)
-* [echʘpen Foundation web site](http://www.echopen.org/)
+* [Other echʘlab projects](https://github.com/echopen-foundation/echolab_home/wiki)
+* [echʘpen Foundation web site](http://www.echopenfoundation.org/)
 
 ---
