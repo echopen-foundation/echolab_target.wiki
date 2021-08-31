@@ -4,7 +4,7 @@
 
 ---
 
-<p align="center"><img src="/echopen-foundation/echolab_chuck/blob/main/look@me.jpg" width="30%"/><img src="/echopen-foundation/echolab_chuck/blob/main/look@me_2x.jpg" width="30%"/></p>
+<p align="center"><img src="/echopen-foundation/echolab_target/blob/main/look@me.jpg" width="30%"/>&nbsp;<img src="/echopen-foundation/echolab_target/blob/main/look@me_2x.jpg" width="30%"/></p>
 
 # echʘlab Target
 
