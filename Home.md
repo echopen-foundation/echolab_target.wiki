@@ -1,4 +1,4 @@
-# echʘlab Chuck
+# echʘlab Target
 
 <p align="center"><img src="/echopen-foundation/echolab_target/blob/main/look@me.jpg" alt="Project picture" width="30%" />&nbsp;&nbsp;<img src="/echopen-foundation/echolab_target/blob/main/look@me_2x.jpg" alt="Project picture" width="30%" /></p>
 
